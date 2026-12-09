@@ -22,7 +22,7 @@ about:
 
 **Michelle Franc Ragsac** is a Filipino American bioinformatician based in sunny San Diego, California. When not analyzing genetic data at the command line, Michelle enjoys exploring the food scene in whatever city she's in or playing with her shiba inu, Yuuki.
 
-Currently, she is a **Postdoctoral Scholar** studying pediatric asthma in [Tiffany Amariuta's](https://www.amariutalab.org/) group at the University of California, San Diego [Halıcıoğlu Data Science Institute](https://datascience.ucsd.edu/).
+Currently, she is a **Bioinformatics Engineer** at Quest Diagnostics.
 
 # `education`
 
@@ -30,9 +30,12 @@ Currently, she is a **Postdoctoral Scholar** studying pediatric asthma in [Tiffa
 * **Ph.D.** Bioinformatics & Systems Biology (*Sep 2018--Dec 2022*)
 * **B.S.** Bioengineering: Bioinformatics (*Sep 2013--Sep 2017*)
 
+### Miramar College
+* **200-Hour Certificate** Yoga Teacher Training (YTT) (*Jun 2026--Dec 2026*)
+
 # `work`
 
 * [`Empirico`](https://www.empiri.co/) - **Senior Data Scientist** in Data & Engineering, Bioinformatics (*Mar 2023--Jun 2024*)
-* [`Agena Bioscience`](https://www.agenabio.com/) - **Temporary Research Associate** in Research & Development, Molecular Tools (*Jan 2018--Aug 2018*)
-* [`Agena Bioscience`](https://www.agenabio.com/) - **Temporary Junior Lab Data Analyst** in Applications and Technology Services, Assays by Agena (*Sep 2017--Dec 2017*)
+* [`Agena Bioscience`](https://www.agenabio.com/) - **Research Associate, Contractor** in Research & Development, Molecular Tools (*Jan 2018--Aug 2018*)
+* [`Agena Bioscience`](https://www.agenabio.com/) - **Junior Lab Data Analyst, Contractor** in Applications and Technology Services, Assays by Agena (*Sep 2017--Dec 2017*)
 * [`CS Bio`](https://www.csbio.com/) - **Summer Intern** in Quality Control *through the San Mateo Biotechnology Regional Occupational Training Program (ROP)* (*Jun 2012--Aug 2012*)
